@@ -37,11 +37,7 @@ Welcome to my GitHub profile! I'm a Computer Science graduate passionate about P
 ---
 
 
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tarunreddy2809&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tarunreddy2809&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
