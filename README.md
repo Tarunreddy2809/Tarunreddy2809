@@ -45,13 +45,19 @@ Welcome to my GitHub profile! I'm a Computer Science graduate passionate about P
 
 ---
 
-## 🤝 Connect With Me
+## 🔗 Connect With Me
 
-📧 **Email:** [tarunreddy05680@gmail.com](mailto:tarunreddy05680@gmail.com)
-
-💼 **LinkedIn:** [Reddy Tarun Sai](https://www.linkedin.com/)
-
-🐙 **GitHub:** [Tarunreddy2809](https://github.com/Tarunreddy2809)
+<p align="left">
+<a href="mailto:tarunreddy05680@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Tarunreddy2809">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
 
 ---
 
